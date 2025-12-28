@@ -1,0 +1,2 @@
+calibre_plugins.waifu2x_super_resolution
+

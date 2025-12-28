@@ -1,0 +1,87 @@
+Waifu2x Super Resolution Calibre插件 - 安装说明
+===============================================
+
+快速安装指南
+-----------
+
+1. 准备工作
+   - 下载并安装 waifu2x-ncnn-vulkan
+     Windows: https://github.com/nihui/waifu2x-ncnn-vulkan/releases
+     下载对应系统的版本，解压到任意目录，记住 waifu2x-ncnn-vulkan.exe 的路径
+
+2. 安装插件
+   方法一：使用ZIP文件
+   - 将所有插件文件打包成 ZIP 文件
+   - 在Calibre中点击"首选项" → "插件" → "从文件加载插件"
+   - 选择打包好的ZIP文件
+   - 重启Calibre
+
+   方法二：直接从文件夹安装
+   - 将所有插件文件放在同一个文件夹中
+   - 在Calibre中点击"首选项" → "插件" → "从文件加载插件"
+   - 选择包含插件文件的文件夹
+   - 重启Calibre
+
+3. 配置插件
+   - 打开Calibre
+   - 点击"首选项" → "插件"
+   - 在插件列表中找到"Waifu2x Super Resolution"
+   - 点击"自定义插件"按钮
+   - 点击"浏览"按钮，选择 waifu2x-ncnn-vulkan.exe 的路径
+   - 调整其他设置（可选）
+   - 点击"确定"保存
+
+4. 开始使用
+   - 在Calibre中右键点击一本书，选择"编辑书籍"
+   - 在编辑器工具栏中找到"图片超分辨率"按钮
+   - 或使用快捷键 Ctrl+Shift+W
+   - 选择要处理的图片，调整参数
+   - 点击"开始处理"
+
+文件清单
+--------
+必需文件：
+- __init__.py                 (插件主入口)
+- main.py                     (编辑器集成)
+- config.py                   (配置管理)
+- image_processor.py          (图片处理)
+- ui.py                       (用户界面)
+- plugin-import-name-waifu2x_super_resolution.txt
+
+可选文件：
+- images/plugin_icon.png      (插件图标)
+- README.md                   (详细文档)
+- 安装说明.txt                (本文件)
+
+常见问题
+--------
+
+Q: 插件安装后在哪里找到？
+A: 打开书籍编辑器后，在工具栏中会出现"图片超分辨率"按钮。
+
+Q: 必须要waifu2x吗？
+A: 是的，插件需要调用waifu2x程序来处理图片。
+
+Q: 支持哪个版本的waifu2x？
+A: 推荐使用waifu2x-ncnn-vulkan，也支持waifu2x-caffe等其他版本。
+
+Q: 没有显卡可以用吗？
+A: 可以，在设置中取消"使用GPU加速"，会使用CPU处理（速度较慢）。
+
+Q: 处理后的图片在哪里？
+A: 处理后的图片会直接替换书籍中的原图片，记得保存书籍。
+
+Q: 如何恢复原图？
+A: 如果开启了"备份原始图片"选项，可以在书籍文件列表中找到 .backup 文件。
+
+系统要求
+--------
+- Calibre 5.0 或更高版本
+- Windows/Linux/macOS
+- waifu2x可执行程序
+- （可选）支持Vulkan的显卡用于GPU加速
+
+获取帮助
+--------
+详细文档请参考 README.md 文件。
+
